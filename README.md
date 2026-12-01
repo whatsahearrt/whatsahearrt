@@ -54,7 +54,7 @@ ${\space}$
 <img width="405" height="150" alt="image" src="https://github.com/user-attachments/assets/566a08db-3c41-46d6-89ce-f3ae64f47b84" />
 </details>
 
-[poohub](https://rentry.co/hauntedclass) ${\color{#540434} :3}$
+[poohub](https://rentry.co/hauntedclass) ${\color{#2b758a} :3}$
 
 ${\space}$
 
