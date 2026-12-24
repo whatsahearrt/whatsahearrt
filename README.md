@@ -63,16 +63,31 @@ ${\space}$
 
 <img width="60" height="80" alt="image-removebg-preview" src="https://github.com/user-attachments/assets/dbd5e1a7-fa62-4611-a6f1-63f2d9f31941" />
 
+
+
+
+
 <details>
-<summary>${\color{#540434} Thankchuu<3 }$<summary>
+<summary>${\color{#540434} Thankchuu<3 }$</summary>
+
+${\space}$
+
+${\color{#e0b577}}$ [pt-walf-of-fame](https://github.com/pt-walk-of-fame
+)
+${\color{#e0b577}}$ [pt-friendships (ty Rodri •v•)](https://github.com/pt-friendships
+) />
+</details>
+
+
+
+
+
+${\color{#540434} Thankchuu<3 }$
 
 ${\color{#e0b577}}$ [pt-walf-of-fame](https://github.com/pt-walk-of-fame
 )
 ${\color{#e0b577}}$ [pt-friendships (ty Rodri •v•)](https://github.com/pt-friendships
 )
-</details>
-
-${\space}$
 
 
 <img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/c2f3499b-8c36-4118-a248-f058b28aa097" />
